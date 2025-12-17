@@ -1,0 +1,923 @@
+@import url("https://fonts.googleapis.com/css2?family=Inter:wght@400;600;700&display=swap");
+@import url("https://fonts.googleapis.com/css2?family=Lexend+Exa&display=swap");
+
+body {
+  background-color: #ffffff;
+  margin: 0;
+  padding: 0;
+  overflow-x: hidden;
+}
+
+.logo {
+  display: flex;
+  width: 104px;
+  height: 37px;
+  transform: translate(100%, 50%);
+}
+
+.baixar-aplicativo {
+  display: flex;
+  background-color: #f4770d;
+  width: 170px;
+  height: 50px;
+  border-radius: 10px;
+  left: 1198.5px;
+}
+
+.baixar-aplicativo a {
+  display: flex;
+  color: #fff;
+  text-decoration: none;
+  justify-content: center;
+  align-items: center;
+  transform: translateX(20%);
+  font-family: "Inter", sans-serif;
+}
+
+.baixar-aplicativo1 {
+  transform: translate(85%, -40%);
+}
+
+#Baixar-App h1 {
+  font-family: "Lexend Exa", sans-serif;
+  display: flex;
+  color: #12141d;
+  font-size: 48px;
+  width: 700px;
+  height: 138px;
+  top: 225px;
+  left: 510px;
+  font-weight: 700;
+  size: 48px;
+  transform: translate(80%);
+}
+
+.BA-p1 {
+  color: #12141d;
+  font-family: "Inter", sans-serif;
+  width: 510px;
+  height: 84px;
+  opacity: 0.7;
+  font-weight: 400;
+  align-items: center;
+  transform: translate(34vw);
+  text-align: center;
+  font-size: 18px;
+}
+
+.baixar-aplicativo2 {
+  transform: translate(44%);
+}
+
+.googlePlay,
+.appStore {
+  display: none;
+}
+
+.BA-p2 {
+  /* Falta a fonte "Plus Jakarta Sans" */
+  display: flex;
+  width: 215px;
+  height: 26px;
+  top: 599px;
+  opacity: 0.6;
+  font-weight: 400;
+  font-size: 14px;
+  line-height: 26px;
+  justify-content: center;
+  transform: translate(370%);
+  padding-bottom: 200px;
+}
+
+#categorias {
+  background-color: #1c1c1c; /* fundo escuro */
+  padding: 40px 20px;
+  color: white;
+  text-align: center;
+  font-family: "Lexend Exa", sans-serif;
+  height: 472px;
+}
+
+#categorias h2 {
+  font-size: 1.8rem;
+  margin-bottom: 40px;
+}
+
+.icones {
+  display: flex;
+  flex-wrap: wrap;
+  grid-template-columns: repeat(4, 1fr);
+  justify-content: center;
+  gap: 30px;
+}
+
+.icones div {
+  width: 120px;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  text-align: center;
+}
+
+.icones img {
+  width: 60px;
+  height: 60px;
+  margin-bottom: 10px;
+}
+
+.icones p {
+  font-size: 1rem;
+  margin: 0;
+}
+
+.sobre-nos1 {
+  display: flex;
+  align-items: center;
+  justify-content: flex-start; /* imagem à esquerda, texto à direita */
+  background-color: #ffffff;
+  color: #12141d;
+  padding: 60px 40px;
+  font-family: "Lexend Exa", sans-serif;
+  gap: 80px;
+  flex-wrap: wrap;
+}
+
+.sobre-nos1 .imagem img {
+  width: 700px; /* imagem maior */
+  height: auto;
+  border-radius: 50%; /* opcional, estilo circular */
+  transform: translate(10%);
+}
+
+.sobre-nos1 .texto {
+  max-width: 600px;
+  text-align: left;
+  transform: translate(50%);
+}
+
+.sobre-nos1 h1 {
+  font-size: 2.2rem;
+  margin-bottom: 20px;
+}
+
+.sobre-nos1 h4 {
+  font-size: 1.3rem;
+  margin-bottom: 15px;
+  font-weight: 400;
+}
+
+.sobre-nos1 p {
+  font-size: 1.1rem;
+  line-height: 1.6;
+}
+
+.sobre-nos2 {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  background-color: #ffffff;
+  color: #12141d;
+  padding: 60px 40px;
+  font-family: "Lexend Exa", sans-serif;
+  gap: 60px;
+  flex-wrap: wrap;
+  transform: translate(10%);
+}
+
+.sobre-nos2 .texto {
+  max-width: 500px;
+}
+
+.sobre-nos2 h1 {
+  font-size: 2rem;
+  margin-bottom: 30px;
+}
+
+.baixar-app {
+  background-color: #ff7a00;
+  color: white;
+  padding: 15px 30px;
+  font-size: 1.1rem;
+  font-weight: bold;
+  border-radius: 59px;
+  cursor: pointer;
+  display: inline-block;
+  transition: background-color 0.3s ease;
+}
+
+.baixar-app:hover {
+  background-color: #e56c00;
+}
+
+.sobre-nos2 .imagem img {
+  width: 700px;
+  height: auto;
+  border-radius: 12px;
+  transform: translate(-40%);
+}
+
+.sobre-nos3 {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  background-color: #ffffff;
+  color: #12141d;
+  padding: 60px 40px;
+  font-family: "Lexend Exa", sans-serif;
+  gap: 60px;
+  flex-wrap: wrap;
+  transform: translate(-20%);
+}
+
+.sobre-nos3 .imagens {
+  display: flex;
+  flex-direction: column;
+  gap: 20px;
+}
+
+.sobre-nos3 .imagens img {
+  width: 700px;
+  height: auto;
+  border-radius: 12px;
+  transform: translate(70%);
+}
+
+.sobre-nos3 .texto {
+  max-width: 500px;
+  text-align: left;
+}
+
+.sobre-nos3 .texto h1 {
+  font-size: 2rem;
+  margin-bottom: 30px;
+}
+
+.sobre-nos3 .categorias {
+  display: flex;
+  align-items: baseline;
+  gap: 10px;
+}
+
+.sobre-nos3 .categorias h1 {
+  font-size: 3rem;
+  color: #22df7e;
+  margin: 0;
+}
+
+.sobre-nos3 .categorias p {
+  font-size: 1.2rem;
+  margin: 0;
+}
+
+.sobre-nos4 {
+  background-color: #ffffff;
+  color: #12141d;
+  padding: 60px 40px;
+  font-family: "Lexend Exa", sans-serif;
+  text-align: center;
+}
+
+.sobre-nos4 h1 {
+  font-size: 2.2rem;
+  margin-bottom: 50px;
+}
+
+.recursos-grid {
+  display: grid;
+  gap: 40px;
+  grid-template-columns: repeat(3, 1fr); /* 3 colunas por linha */
+}
+
+.recurso {
+  background-color: #fff;
+  padding: 30px 20px;
+  border-radius: 12px;
+  text-align: center;
+  transition: transform 0.3s ease;
+}
+
+.recurso:hover {
+  transform: translateY(-5px);
+}
+
+.recurso img {
+  width: 27.7px;
+  height: 30px;
+  height: 60px;
+  margin-bottom: 20px;
+  transform: translate(-900%, 60%);
+}
+
+.recurso h4 {
+  font-size: 18px;
+  margin-bottom: 10px;
+  transform: translate(-22%);
+}
+
+.recurso p {
+  font-size: 16px;
+  line-height: 1.5;
+  text-align: justify;
+}
+
+.baixe-voce-tambem {
+  background-color: #ffffff;
+  text-align: center;
+  padding: 80px 20px;
+  font-family: "Inter", sans-serif;
+}
+
+.baixe-voce-tambem h1 {
+  font-size: 2rem;
+  color: #333333;
+  margin-bottom: 40px;
+  font-weight: 600;
+  font-family: "Lexend Exa", sans-serif;
+}
+
+.baixar-aplicativo3 {
+  display: flex;
+  justify-content: center;
+}
+
+.baixar-aplicativo a {
+  background-color: #ff7a00;
+  color: white;
+  text-decoration: none;
+  font-size: 1.1rem;
+  font-weight: bold;
+  border-radius: 8px;
+  transition: background-color 0.3s ease;
+  transform: translate(10%);
+}
+
+.baixar-aplicativo a:hover {
+  background-color: #e56c00;
+}
+
+footer {
+  background-color: #ffffff;
+  color: rgb(0, 0, 0);
+  padding: 40px 60px;
+  font-family: "Lexend Exa", sans-serif;
+}
+
+footer .redes {
+  display: flex;
+  justify-content: flex-end;
+  gap: 20px;
+  margin-bottom: 20px;
+}
+
+footer .redes img {
+  width: 24px;
+  height: 24px;
+  cursor: pointer;
+  transition: transform 0.3s ease;
+}
+
+footer .redes img:hover {
+  transform: scale(1.1);
+}
+
+footer .linha {
+  height: 1px;
+  background-color: #444;
+  margin-bottom: 20px;
+}
+
+footer .direitos-autorais {
+  display: flex;
+  justify-content: space-between;
+  flex-wrap: wrap;
+  font-size: 0.9rem;
+  color: #000000;
+}
+
+footer .direitos-autorais p {
+  margin: 5px 0;
+}
+
+.Bolas {
+  position: relative;
+  width: 100%;
+  height: 300px; /* ajuste conforme o espaço desejado */
+  overflow: visible;
+}
+
+/* Bola laranja */
+.bola-laranja {
+  position: absolute;
+  top: 50px;
+  left: 20px;
+  width: 200px;
+  height: 200px;
+  background-color: #00d084;
+  border-radius: 50%;
+  filter: blur(120px);
+  opacity: 0.6;
+  transform: translate(100%);
+}
+
+/* Bola verde */
+.bola-verde {
+  position: absolute;
+  top: 0;
+  right: 40px;
+  width: 200px;
+  height: 200px;
+  background-color: #ff7a00;
+  border-radius: 50%;
+  filter: blur(120px);
+  opacity: 0.6;
+  transform: translate(-100%);
+}
+
+.bola-laranja-solida {
+  position: absolute;
+  top: 80px;
+  left: 60px;
+  width: 120px;
+  height: 120px;
+  background-color: #00d084;
+  border-radius: 50%;
+  z-index: 2;
+  transform: translate(160%);
+  border: 5px solid white;
+}
+
+/* Bola verde sólida */
+.bola-verde-solida {
+  position: absolute;
+  top: 40px;
+  right: 80px;
+  width: 100px;
+  height: 100px;
+  background-color: #ff7a00;
+  border-radius: 50%;
+  z-index: 2;
+  transform: translate(-200%, 50%);
+  border: 5px solid white;
+}
+
+.googlePlay2,
+.appStore2{
+    display: none;
+}
+
+.seta-baixo {
+  display: none;
+}
+
+/* primeira pagina mobile */
+
+@media (max-width: 768px) {
+  /* HEADER */
+  header {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    padding: 20px;
+    background: transparent;
+  }
+
+  .logo {
+    width: 100px;
+    height: auto;
+    transform: translate(130%);
+  }
+
+  .baixar-aplicativo1 {
+    transform: none;
+  }
+
+  .baixar-aplicativo {
+    background-color: #f4770d;
+    border-radius: 8px;
+    min-width: 140px;
+    height: 44px;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    padding: 0 12px;
+  }
+
+  .baixar-aplicativo a {
+    color: #fff;
+    font-size: 0.95rem;
+    font-weight: bold;
+    text-decoration: none;
+    transform: none;
+  }
+
+  /* PRIMEIRA SECTION */
+  #Baixar-App {
+    text-align: center;
+    padding: 40px 20px;
+    background: linear-gradient(
+      to bottom,
+      #ffe5cc,
+      #ffffff
+    ); /* gradiente suave */
+    position: relative;
+  }
+
+  #Baixar-App h1 {
+    font-family: "Lexend Exa", sans-serif;
+    font-size: 1.6rem;
+    line-height: 1.3;
+    color: #12141d;
+    margin-bottom: 16px;
+    transform: none;
+    width: auto;
+  }
+
+  .BA-p1 {
+    font-family: "Inter", sans-serif;
+    font-size: 1rem;
+    line-height: 1.5;
+    color: #12141d;
+    opacity: 0.8;
+    margin-bottom: 24px;
+    transform: none;
+    width: auto;
+  }
+
+  /* Bolas decorativas */
+  .Bolas {
+    position: relative;
+    height: 200px;
+    margin-bottom: 24px;
+    overflow: visible;
+  }
+
+  .bola-laranja,
+  .bola-verde {
+    position: absolute;
+    width: 160px;
+    height: 160px;
+    border-radius: 50%;
+    filter: blur(100px);
+    opacity: 0.5;
+    transform: none;
+  }
+
+  .bola-laranja {
+    background-color: #00d084;
+    top: 40px;
+    left: -40px;
+  }
+
+  .bola-verde {
+    background-color: #ff7a00;
+    top: 0;
+    right: -40px;
+  }
+
+  /* Esconde os círculos sólidos no mobile */
+  .bola-laranja-solida,
+  .bola-verde-solida {
+    display: none;
+  }
+
+  /* Botão + ícones de loja */
+  .baixar-aplicativo2 {
+    transform: none;
+    margin: 16px 0;
+    display: flex;
+    justify-content: center;
+  }
+
+  .baixar-aplicativo2 .baixar-aplicativo {
+    flex-direction: column;
+    align-items: center;
+    gap: 12px;
+    padding: 16px;
+  }
+
+  /* Esconde todos os botões laranjas no mobile */
+  .baixar-aplicativo,
+  .baixar-app {
+    display: none;
+  }
+
+  .baixar-aplicativo2 .googlePlay,
+  .baixar-aplicativo2 .appStore {
+    display: block;
+    width: 140px;
+    height: auto;
+    transform: translateY(-300%);
+  }
+
+  /* Texto final */
+  .BA-p2 {
+    display: none;
+  }
+
+  /* Section categorias */
+  #categorias {
+    background-color: #1c1c1c;
+    color: white;
+    padding: 40px 20px;
+    text-align: center;
+  }
+
+  #categorias h2 {
+    font-size: 1.4rem;
+    line-height: 1.4;
+    margin-bottom: 32px;
+    font-family: "Lexend Exa", sans-serif;
+  }
+
+  .icones {
+    display: grid;
+    grid-template-columns: repeat(3, 1fr); /* 3 por linha */
+    gap: 24px;
+    justify-items: center;
+  }
+
+  .icones div {
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    text-align: center;
+  }
+
+  .icones img {
+    width: 48px;
+    height: 48px;
+    margin-bottom: 8px;
+  }
+
+  .icones p {
+    font-size: 1rem;
+    margin: 0;
+    font-family: "Inter", sans-serif;
+  }
+
+  /* Esconde botões laranjas se houver */
+  .baixar-aplicativo,
+  .baixar-app {
+    display: none;
+  }
+
+  .icones .Concretos {
+    display: none;
+  }
+
+  .sobre-nos1 {
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    padding: 40px 20px;
+    background-color: #ffffff;
+    text-align: center;
+  }
+
+  .sobre-nos1 .imagem img {
+    width: 100%;
+    max-width: 320px;
+    height: auto;
+    margin-bottom: 24px;
+    border-radius: 12px;
+    transform: translate(-5%);
+  }
+
+  .sobre-nos1 .texto h1 {
+    font-size: 1.5rem;
+    line-height: 1.3;
+    margin-bottom: 12px;
+    font-family: "Lexend Exa", sans-serif;
+    color: #12141d;
+    transform: translate(-50%);
+  }
+
+  .sobre-nos1 .texto h4 {
+    font-size: 1.1rem;
+    line-height: 1.4;
+    margin-bottom: 16px;
+    font-family: "Inter", sans-serif;
+    color: #333;
+    font-weight: 500;
+    transform: translate(-50%);
+  }
+
+  .sobre-nos1 .texto p {
+    font-size: 1rem;
+    line-height: 1.6;
+    font-family: "Inter", sans-serif;
+    color: #444;
+    margin: 0;
+    transform: translate(-50%);
+  }
+
+  .sobre-nos2 {
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    padding: 40px 20px;
+    background-color: #ffffff;
+    text-align: center;
+  }
+
+  .sobre-nos2 .texto h1 {
+    font-size: 1.5rem;
+    line-height: 1.4;
+    margin-bottom: 24px;
+    font-family: "Lexend Exa", sans-serif;
+    color: #12141d;
+    transform: translate(-10%, 200%);
+  }
+
+  .sobre-nos2 .baixar-app {
+    display: flex;
+    transform: translate(-10%, 2050%);
+  }
+
+  .sobre-nos2 .imagem img {
+    width: 100%;
+    max-width: 360px;
+    height: auto;
+    border-radius: 12px;
+    transform: translate(-10%, -100%);
+  }
+
+  .sobre-nos3 {
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    padding: 40px 20px;
+    background-color: #ffffff;
+    text-align: center;
+  }
+
+  .sobre-nos3 .imagens img {
+    width: 100%;
+    max-width: 360px;
+    height: auto;
+    margin-bottom: 24px;
+    border-radius: 12px;
+    transform: translate(30%);
+  }
+
+  .sobre-nos3 .texto h1 {
+    font-size: 1.5rem;
+    line-height: 1.4;
+    margin-bottom: 24px;
+    font-family: "Lexend Exa", sans-serif;
+    color: #12141d;
+    transform: translate(30%);
+  }
+
+  .sobre-nos3 .categorias {
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    gap: 4px;
+  }
+
+  .sobre-nos3 .categorias h1 {
+    display: none;
+    font-size: 2rem;
+    color: #00d084;
+    margin: 0;
+    font-family: "Lexend Exa", sans-serif;
+  }
+
+  .sobre-nos3 .categorias p {
+    display: none;
+    font-size: 1rem;
+    color: #333;
+    margin: 0;
+    font-family: "Inter", sans-serif;
+  }
+
+  .sobre-nos4 {
+    background-color: #ffffff;
+    padding: 40px 20px;
+    text-align: center;
+  }
+
+  .sobre-nos4 h1 {
+    font-size: 1.5rem;
+    line-height: 1.4;
+    margin-bottom: 32px;
+    font-family: "Lexend Exa", sans-serif;
+    color: #12141d;
+  }
+
+  .recursos-grid {
+    display: flex;
+    flex-direction: column;
+    gap: 32px;
+    align-items: center;
+  }
+
+  .recurso {
+    width: 100%;
+    max-width: 320px;
+    background-color: #f9f9f9;
+    border-radius: 12px;
+    padding: 24px;
+    box-shadow: 0 2px 8px rgba(0, 0, 0, 0.05);
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    text-align: center;
+  }
+
+  .recurso img {
+    width: 48px;
+    height: 48px;
+    margin-bottom: 16px;
+    transform: translate(-370%, 150%);
+  }
+
+  .recurso h4 {
+    font-size: 1.1rem;
+    margin-bottom: 12px;
+    font-family: "Lexend Exa", sans-serif;
+    color: #333;
+    transform: translate(0%);
+  }
+
+  .recurso p {
+    display: none;
+    font-size: 0.95rem;
+    line-height: 1.5;
+    font-family: "Inter", sans-serif;
+    color: #555;
+    margin: 0;
+  }
+
+  /* Esconde botões laranjas se houver */
+  .baixar-aplicativo,
+  .baixar-app {
+    display: none;
+  }
+
+ .recurso .seta-baixo {
+    display: inline-block;
+    position: relative;
+    transform: translateX(5%); /* ou X para mover lateralmente */
+  }
+
+  .googlePlay2{
+    display: block;
+    width: 180px;
+    transform: translate(0%);
+  }
+
+  .appStore2{
+    display: block;
+    width: 200px;
+    transform: translate(0%);
+  }
+
+  @media (max-width: 768px) {
+  footer {
+    background-color: #f5f5f5;
+    padding: 32px 20px;
+    text-align: center;
+  }
+
+  .redes {
+    display: flex;
+    justify-content: center;
+    gap: 24px;
+    margin-bottom: 24px;
+  }
+
+  .redes img {
+    width: 32px;
+    height: 32px;
+  }
+
+  .linha {
+    width: 100%;
+    height: 1px;
+    background-color: #ccc;
+    margin-bottom: 24px;
+  }
+
+  .direitos-autorais p:first-child {
+    font-size: 0.9rem;
+    color: #555;
+    margin-bottom: 8px;
+    font-family: 'Inter', sans-serif;
+    transform: translate(30%);
+  }
+
+  .direitos-autorais p:last-child {
+    font-size: 0.9rem;
+    color: #12141D;
+    font-family: 'Inter', sans-serif;
+    display: flex;
+    justify-content: center;
+    gap: 12px;
+    flex-wrap: wrap;
+    transform: translate(5%);
+  }
+}
+
+}
